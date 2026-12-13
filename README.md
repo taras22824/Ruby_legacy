@@ -3,7 +3,7 @@
 > ⚠️ **IMPORTANT REQUIREMENT:**
 > To make **Ruby Legacy** work properly without crashes or compatibility issues, you **MUST** use my fixed fork of NJARM instead of the original version!
 > 
-> 👉 **[Download NJARM Fixed Fork on GitHub](https://github.com)**
+> 👉 **[Download NJARM Fixed Fork on GitHub](https://github.com/taras22824/NJARM-2/releases/tag/njarm_fix)**
 
 An addon for **Not Just Another Ruby Mod 2 (NJARM 2.2c)** that brings back classic content, blocks, and items removed or changed since **NJARM 1.4.4b** for **Minecraft 1.12.2**.
 
