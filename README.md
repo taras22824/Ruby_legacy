@@ -19,3 +19,5 @@ An addon for **Not Just Another Ruby Mod 2 (NJARM 2.2c)** that brings back class
 ### 🙏 Credits:
 * Original **Not Just Another Ruby Mod** created by **jbredwards**.
 * **Ruby Legacy** addon developed by **taras22824**.
+
+Co-authored-by: Claude <noreply@anthropic.com>
